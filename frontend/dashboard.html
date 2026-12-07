@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Task Manager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Task Manager</h1>
+                <p>Welcome, <span id="userName">User</span>!</p>
+            </div>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </header>
+
+        <section class="task-form-card">
+            <h2>Create New Task</h2>
+
+            <form id="taskForm">
+                <input type="hidden" id="taskId">
+
+                <label for="title">Task Title</label>
+                <input type="text" id="title" placeholder="Enter task title" required>
+
+                <label for="description">Description</label>
+                <textarea id="description" placeholder="Enter task description"></textarea>
+
+                <label for="status">Task Status</label>
+                <select id="status">
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <button type="submit" id="submitBtn">Add Task</button>
+                <button type="button" id="cancelEditBtn" hidden>Cancel Edit</button>
+            </form>
+
+            <p id="taskMessage"></p>
+        </section>
+
+        <section class="tasks-section">
+            <h2>My Tasks</h2>
+            <div id="taskList" class="task-list">
+                Loading tasks...
+            </div>
+        </section>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
